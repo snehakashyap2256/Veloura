@@ -1,0 +1,213 @@
+:root {
+  --navy: #081a33;
+  --gold: #c9a227;
+  --cream: #f8f4ec;
+}
+
+.about-hero {
+  background: var(--cream);
+
+  padding: 150px 0 120px;
+}
+
+/* Heading */
+
+.about-heading {
+  max-width: 800px;
+
+  margin: auto;
+
+  margin-bottom: 90px;
+}
+
+.about-heading span {
+  color: var(--gold);
+
+  letter-spacing: 4px;
+
+  font-size: 13px;
+
+  font-weight: 600;
+}
+
+.about-heading h1 {
+  margin: 20px 0;
+
+  font-size: 72px;
+
+  color: var(--navy);
+
+  line-height: 1.05;
+
+  font-family: "Cormorant Garamond", serif;
+}
+
+.about-heading p {
+  color: #666;
+
+  font-size: 19px;
+
+  line-height: 2;
+}
+
+/* Gallery */
+
+.gallery-wrapper {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 40px;
+
+  align-items: start;
+}
+
+.gallery-column {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 40px;
+}
+
+.gallery-column.second {
+  margin-top: 100px;
+}
+
+/* Cards */
+
+.gallery-image {
+  position: relative;
+
+  overflow: hidden;
+
+  border-radius: 35px;
+
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+}
+
+.gallery-image img {
+  width: 100%;
+
+  height: 100%;
+
+  object-fit: cover;
+
+  transition: 0.5s;
+}
+
+.gallery-image:hover img {
+  transform: scale(1.08);
+}
+
+.tall {
+  height: 520px;
+}
+
+.small {
+  height: 330px;
+}
+
+/* Labels */
+
+.image-tag {
+  position: absolute;
+
+  left: 20px;
+
+  bottom: 20px;
+
+  background: white;
+
+  padding: 10px 22px;
+
+  border-radius: 50px;
+
+  color: var(--navy);
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Bottom Stats */
+
+.about-bottom {
+  margin-top: 100px;
+
+  display: flex;
+
+  justify-content: center;
+
+  gap: 100px;
+
+  text-align: center;
+}
+
+.about-bottom h2 {
+  color: var(--navy);
+
+  font-size: 52px;
+
+  font-family: "Cormorant Garamond", serif;
+}
+
+.about-bottom span {
+  color: #666;
+
+  letter-spacing: 2px;
+
+  text-transform: uppercase;
+
+  font-size: 13px;
+}
+
+/* Responsive */
+
+@media (max-width: 992px) {
+  .gallery-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-column.second {
+    margin-top: 0;
+  }
+
+  .about-heading h1 {
+    font-size: 52px;
+  }
+
+  .about-bottom {
+    flex-wrap: wrap;
+
+    gap: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-heading h1 {
+    font-size: 40px;
+  }
+
+  .about-heading p {
+    font-size: 17px;
+  }
+
+  .tall {
+    height: 380px;
+  }
+
+  .small {
+    height: 260px;
+  }
+
+  .about-bottom {
+    gap: 30px;
+  }
+
+  .about-bottom h2 {
+    font-size: 36px;
+  }
+}

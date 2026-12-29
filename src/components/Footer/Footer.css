@@ -1,0 +1,143 @@
+:root {
+  --navy: #081a33;
+  --gold: #c9a227;
+  --goldLight: #e3bf55;
+}
+
+.footer {
+  background: #081a33;
+
+  color: white;
+
+  padding: 90px 0 30px;
+}
+
+.footer-logo {
+  font-family: "Astigmatic", cursive;
+
+  color: var(--gold);
+
+  font-size: 48px;
+
+  margin-bottom: 20px;
+}
+
+.footer-about {
+  color: #d5d5d5;
+
+  line-height: 1.9;
+
+  margin-bottom: 30px;
+}
+
+.footer h5 {
+  color: white;
+
+  margin-bottom: 25px;
+
+  font-family: "Cormorant Garamond", serif;
+
+  font-size: 28px;
+}
+
+.footer ul {
+  list-style: none;
+
+  padding: 0;
+
+  margin: 0;
+}
+
+.footer li {
+  margin-bottom: 14px;
+}
+
+.footer a {
+  color: #d5d5d5;
+
+  text-decoration: none;
+
+  transition: 0.3s;
+}
+
+.footer a:hover {
+  color: var(--gold);
+}
+
+.footer-social {
+  display: flex;
+
+  gap: 15px;
+}
+
+.footer-social a {
+  width: 46px;
+
+  height: 46px;
+
+  border-radius: 50%;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  background: rgba(255, 255, 255, 0.08);
+
+  color: white;
+
+  transition: 0.35s;
+}
+
+.footer-social a:hover {
+  background: var(--gold);
+
+  color: #081a33;
+
+  transform: translateY(-5px);
+}
+
+.contact-item {
+  display: flex;
+
+  align-items: center;
+
+  gap: 15px;
+
+  margin-bottom: 22px;
+
+  color: #ddd;
+}
+
+.contact-item svg {
+  color: var(--gold);
+}
+
+.footer hr {
+  border-color: rgba(255, 255, 255, 0.12);
+
+  margin: 55px 0 25px;
+}
+
+.copyright {
+  text-align: center;
+
+  color: #aaa;
+
+  font-size: 15px;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    text-align: center;
+  }
+
+  .footer-social {
+    justify-content: center;
+  }
+
+  .contact-item {
+    justify-content: center;
+  }
+}

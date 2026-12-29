@@ -1,0 +1,236 @@
+.profile-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #081c33, #0f2940);
+  padding: 130px 0 80px;
+}
+
+/* Passport Card */
+
+.passport-card {
+  background: #fff;
+  border-radius: 30px;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.18);
+}
+
+.passport-left {
+  background: linear-gradient(160deg, #0f2940, #163b5a);
+  color: #fff;
+  padding: 60px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.avatar {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: #d4af37;
+  color: #0f2940;
+  font-size: 3rem;
+  font-weight: 700;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 25px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+.passport-left h2 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 3rem;
+  margin-bottom: 12px;
+}
+
+.member-tag {
+  background: #d4af37;
+  color: #081c33;
+  padding: 10px 24px;
+  border-radius: 30px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* Right */
+
+.passport-right {
+  padding: 55px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  align-content: center;
+}
+
+.info-row {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+  background: #faf7f2;
+  padding: 25px;
+  border-radius: 18px;
+  transition: 0.3s;
+}
+
+.info-row:hover {
+  transform: translateY(-5px);
+}
+
+.info-row svg {
+  font-size: 28px;
+  color: #d4af37;
+  margin-top: 5px;
+}
+
+.info-row small {
+  display: block;
+  color: #777;
+  margin-bottom: 6px;
+}
+
+.info-row h5 {
+  margin: 0;
+  color: #081c33;
+  font-size: 1.15rem;
+  word-break: break-word;
+}
+
+/* Statistics */
+
+.stats-grid {
+  margin-top: 45px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.stat-card {
+  background: #fff;
+  border-radius: 22px;
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.stat-card:hover {
+  transform: translateY(-8px);
+}
+
+.stat-card svg {
+  font-size: 2.5rem;
+  color: #d4af37;
+  margin-bottom: 18px;
+}
+
+.stat-card h2 {
+  font-family: "Cormorant Garamond", serif;
+  color: #081c33;
+  font-size: 2.5rem;
+  margin-bottom: 8px;
+}
+
+.stat-card p {
+  color: #777;
+  margin: 0;
+}
+
+/* Buttons */
+
+.profile-actions {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.profile-btn,
+.logout-btn {
+  min-width: 220px;
+  height: 58px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+
+  border-radius: 50px;
+  font-size: 18px;
+  font-weight: 600;
+
+  text-decoration: none;
+  border: none;
+
+  transition: 0.3s;
+}
+
+.profile-btn,
+.logout-btn {
+  padding: 16px 34px;
+  border-radius: 40px;
+  border: none;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.profile-btn {
+  background: #0f2940;
+  color: #fff;
+}
+
+.profile-btn:hover {
+  background: #163b5a;
+  color: #fff;
+}
+
+.profile-btn.outline {
+  background: #fff;
+  color: #0f2940;
+  border: 2px solid #0f2940;
+}
+
+.profile-btn.outline:hover {
+  background: #0f2940;
+  color: #fff;
+}
+
+.logout-btn {
+  background: #d4af37;
+  color: #081c33;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logout-btn:hover {
+  transform: translateY(-3px);
+}
+
+/* Responsive */
+
+@media (max-width: 992px) {
+  .passport-card {
+    grid-template-columns: 1fr;
+  }
+
+  .passport-right {
+    grid-template-columns: 1fr;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .passport-left h2 {
+    font-size: 3.4rem;
+    text-align: center;
+    line-height: 1.15;
+  }
+}

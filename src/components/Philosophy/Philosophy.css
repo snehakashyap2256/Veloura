@@ -1,0 +1,119 @@
+:root {
+  --navy: #081a33;
+  --gold: #c9a227;
+  --cream: #f8f4ec;
+}
+
+.philosophy-section {
+  padding: 120px 0;
+
+  background: linear-gradient(135deg, #fff8ea, #f5e8c7);
+}
+
+.philosophy-heading {
+  max-width: 760px;
+
+  margin: auto;
+
+  margin-bottom: 70px;
+}
+
+.philosophy-heading span {
+  color: var(--gold);
+
+  letter-spacing: 4px;
+
+  font-size: 13px;
+
+  font-weight: 600;
+}
+
+.philosophy-heading h2 {
+  font-family: "Cormorant Garamond", serif;
+
+  color: var(--navy);
+
+  font-size: 60px;
+
+  margin: 20px 0;
+}
+
+.philosophy-heading p {
+  color: #666;
+
+  line-height: 1.9;
+
+  font-size: 18px;
+}
+
+.philosophy-card {
+  background: rgba(255, 255, 255, 0.65);
+
+  backdrop-filter: blur(18px);
+
+  border-radius: 30px;
+
+  padding: 45px 35px;
+
+  text-align: center;
+
+  transition: 0.4s;
+
+  height: 100%;
+
+  border: 1px solid rgba(201, 162, 39, 0.2);
+
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.08);
+}
+
+.philosophy-card:hover {
+  transform: translateY(-10px);
+
+  box-shadow: 0 30px 60px rgba(201, 162, 39, 0.25);
+}
+
+.icon {
+  width: 80px;
+
+  height: 80px;
+
+  margin: auto;
+
+  margin-bottom: 25px;
+
+  border-radius: 50%;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  background: #c9a227;
+
+  color: white;
+
+  font-size: 30px;
+}
+
+.philosophy-card h3 {
+  color: var(--navy);
+
+  font-family: "Cormorant Garamond", serif;
+
+  margin-bottom: 18px;
+
+  font-size: 34px;
+}
+
+.philosophy-card p {
+  color: #666;
+
+  line-height: 1.9;
+}
+
+@media (max-width: 768px) {
+  .philosophy-heading h2 {
+    font-size: 42px;
+  }
+}

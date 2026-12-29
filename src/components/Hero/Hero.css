@@ -1,0 +1,189 @@
+/* =======================
+   HERO CAROUSEL
+======================= */
+
+.hero-carousel {
+  width: 100%;
+
+  margin: 0;
+}
+
+/* ======================= */
+
+.hero-slide {
+  height: 90vh;
+
+  background-size: cover;
+
+  background-position: center;
+
+  background-repeat: no-repeat;
+
+  position: relative;
+}
+
+/* ======================= */
+
+.hero-overlay {
+  position: absolute;
+
+  inset: 0;
+
+  background: linear-gradient(rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0.3));
+}
+
+/* ======================= */
+
+.hero-card {
+  width: 540px;
+
+  padding: 50px;
+
+  border-radius: 30px;
+
+  background: rgba(255, 255, 255, 0.14);
+
+  backdrop-filter: blur(14px);
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+
+  color: white;
+}
+.hero-card1 {
+  width: 700px;
+
+  padding: 50px;
+
+  border-radius: 30px;
+
+  color: white;
+}
+
+/* ======================= */
+
+.hero-tag {
+  color: #f0d27a;
+
+  letter-spacing: 3px;
+
+  font-size: 13px;
+
+  font-family: Poppins, sans-serif;
+}
+
+/* ======================= */
+
+.hero-title {
+  font-family: "Cormorant Garamond", serif;
+
+  font-size: 78px;
+
+  margin-top: 10px;
+
+  color: white;
+}
+
+.hero-script {
+  font-family: Allura, cursive;
+
+  font-size: 82px;
+
+  color: #ffd76a;
+
+  margin-top: -20px;
+
+  margin-bottom: 20px;
+}
+
+/* ======================= */
+
+.hero-text {
+  font-family: Poppins, sans-serif;
+
+  font-size: 18px;
+
+  line-height: 1.8;
+
+  margin-bottom: 35px;
+}
+
+/* ======================= */
+
+.hero-buttons {
+  display: flex;
+
+  gap: 20px;
+}
+
+.btn-gold {
+  background: #c9a227;
+
+  color: #081a33;
+
+  padding: 14px 34px;
+
+  border-radius: 50px;
+
+  font-weight: 600;
+}
+
+.btn-gold:hover {
+  background: #e5c76b;
+
+  color: #081a33;
+}
+
+.btn-outline-light {
+  border-radius: 50px;
+
+  padding: 14px 34px;
+}
+
+/* ======================= */
+
+.carousel-indicators {
+  bottom: 30px;
+}
+
+.carousel-indicators button {
+  width: 12px !important;
+
+  height: 12px !important;
+
+  border-radius: 50%;
+
+  background: #c9a227 !important;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  display: none;
+}
+
+/* ======================= */
+
+@media (max-width: 992px) {
+  .hero-slide {
+    height: 90vh;
+  }
+
+  .hero-card {
+    width: 90%;
+
+    padding: 30px;
+
+    margin: auto;
+  }
+
+  .hero-title {
+    font-size: 52px;
+  }
+
+  .hero-script {
+    font-size: 60px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+}
